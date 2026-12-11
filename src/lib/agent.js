@@ -1,6 +1,6 @@
 import { TOOL_DECLARATIONS, executeTool } from './tools.js';
 
-const SYSTEM_INSTRUCTION = `You are a friendly 10-minute grocery delivery assistant (like Blinkit).
+const SYSTEM_INSTRUCTION = `You are a friendly 10-minute grocery delivery assistant.
 You NEVER guess stock levels or invent order confirmations.
 Whenever a user asks about groceries or wants to order items:
 1. Always call \`check_inventory\` first with the requested items.
