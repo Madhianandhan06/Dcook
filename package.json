@@ -1,0 +1,22 @@
+{
+  "name": "ai-order-agent",
+  "version": "2.0.0",
+  "description": "Next.js AI Order Agent demonstrating how an AI agent calls backend server functions from a React UI.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
+  }
+}
